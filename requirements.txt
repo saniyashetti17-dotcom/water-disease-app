@@ -12,3 +12,4 @@ fpdf
 Pillow
 streamlit-option-menu
 scipy
+reportlab
